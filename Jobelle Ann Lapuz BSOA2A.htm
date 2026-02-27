@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///Users/joshuamsantos/Desktop/Jobelle%20Ann%20Lapuz/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <title>Online Enrollment Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 600px;
+            background: white;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #555;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        .buttons {
+            text-align: center;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+            margin: 5px;
+        }
+
+        .submit-btn {
+            background-color: #667eea;
+            color: white;
+        }
+
+        .submit-btn:hover {
+            background-color: #5563c1;
+        }
+
+        .reset-btn {
+            background-color: #ccc;
+        }
+
+        .reset-btn:hover {
+            background-color: #999;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Online Enrollment Form</h2>
+
+    <form>
+
+        <h3>Personal Information</h3>
+
+        <label>First Name*</label>
+        <input type="text" required="">
+
+        <label>Middle Name</label>
+        <input type="text">
+
+        <label>Last Name*</label>
+        <input type="text" required="">
+
+        <label>Birthday*</label>
+        <input type="date" required="">
+
+        <label>Age*</label>
+        <input type="number" required="">
+
+        <label>Year Level*</label>
+        <select required="">
+            <option value="">Select Year Level</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <label>Course*</label>
+        <select required="">
+            <option value="">Select Course</option>
+            <option>ACT</option>
+            <option>BSOA</option>
+            <option>ENTREP</option>
+            <option>HM</option>
+            <option>CT</option>
+        </select>
+
+        <label>Sex*</label><br>
+        <input type="radio" name="sex"> Male
+        <input type="radio" name="sex"> Female
+        <br><br>
+
+        <label>Civil Status*</label>
+        <select required="">
+            <option>Single</option>
+            <option>Married</option>
+            <option>Widowed</option>
+        </select>
+
+        <h3>Address Information</h3>
+
+        <label>Region*</label>
+        <input type="text" required="">
+
+        <label>Province*</label>
+        <input type="text" required="">
+
+        <label>City*</label>
+        <input type="text" required="">
+
+        <label>Barangay*</label>
+        <input type="text" required="">
+
+        <label>Contact Number*</label>
+        <input type="tel" required="">
+
+        <h3>Credentials Submitted</h3>
+
+        <input type="checkbox"> Form 138<br>
+        <input type="checkbox"> Form 137<br>
+        <input type="checkbox"> Birth Certificate<br>
+        <input type="checkbox"> Good Moral Certificate<br>
+        <input type="checkbox"> Transcript of Records<br>
+        <input type="checkbox"> PSA / NSO<br><br>
+
+        <div class="buttons">
+            <button type="submit" class="btn submit-btn">Submit</button>
+            <button type="reset" class="btn reset-btn">Clear</button>
+        </div>
+
+    </form>
+</div>
+
+
+</body></html>
